@@ -20,9 +20,10 @@ A personalized trip planner prototype with AI-powered recommendations and festiv
 
 ## 🚀 Quick Start
 
-1. **Navigate to the project folder**:
+1. **Clone the repository and enter the project folder**:
    ```bash
-   cd "ML PROJECTS/Ai trip planner"
+   git clone https://github.com/umangvijay/Ai-Trip-planner-.git
+   cd Ai-Trip-planner-
    ```
 
 2. **Run the application**:
