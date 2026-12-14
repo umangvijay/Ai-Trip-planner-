@@ -1,5 +1,9 @@
 # 🌍 AI Trip Planner Prototype
 
+**[Live demo · Explore the festival catalog](https://umangvijay.github.io/Ai-Trip-planner-/)**
+
+Filter the sample events by month and budget. The browser version is independent of the Python command-line interface.
+
 A personalized trip planner prototype with AI-powered recommendations and festival integration.
 
 ## ✨ Features (Prototype)
